@@ -1,0 +1,68 @@
+# 🧠 Cancer Analysis and Prediction Dashboard
+
+## 📌 Project Overview
+This Power BI dashboard provides an interactive analysis of cancer patient data.  
+It helps in understanding the distribution of **Malignant (M)** and **Benign (B)** cases using different visualizations.
+
+---
+
+## 📊 Key Insights
+- Comparison between Malignant and Benign patients  
+- Analysis of area_mean, area_se, and area_worst  
+- Clear visualization of cancer diagnosis distribution  
+- Interactive dashboard for better understanding  
+
+---
+
+## 🛠️ Tools Used
+- Power BI  
+- Microsoft Excel  
+
+---
+
+## 📸 Dashboard Preview
+
+### 🔹 Dashboard View 1
+![Dashboard](Cancer_Analysis_and_Prediction_Dashboard.png)
+
+### 🔹 Dashboard View 2
+![Dashboard](Cancer_Analysis_and_Prediction_Dashboard1.png)
+
+---
+
+## 📂 Files Included
+- `Cancer_Analysis_and_Prediction_Dashboard.pbix` → Power BI file  
+- `Cancer_Analysis_and_Prediction_Dashboard.png` → Screenshot 1  
+- `Cancer_Analysis_and_Prediction_Dashboard1.png` → Screenshot 2  
+
+---
+
+## 🚀 How to Use
+1. Download the `.pbix` file  
+2. Open in Power BI Desktop  
+3. Explore the visuals and filters  
+
+---
+
+## 💡 Features
+- Interactive visuals  
+- Clean UI design  
+- Real-world dataset  
+- Beginner-friendly project  
+
+---
+
+## 📈 Future Improvements
+- Add prediction model (ML)  
+- More advanced visuals  
+- Deploy dashboard online  
+
+---
+
+## 🙌 Author
+**Aishwarya Chavan**
+
+---
+
+## ⭐ If you like this project
+Give it a star ⭐ on GitHub!
